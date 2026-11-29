@@ -1,251 +1,969 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AS Prime Contracting Company - Professional Construction Solutions</title>
-    <meta name="description" content="AS Prime Contracting Company delivers construction, urban planning, development, and specialized roofing solutions across Jeddah and Saudi Arabia.">
-    <link rel="canonical" href="https://asprimecontracting.com/">
-    
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMA Contracting Company | Integrated Contracting &amp; Facility Solutions — KSA</title>
+  <meta name="description" content="AMA Contracting Company delivers coordinated manpower, construction workforce, technical services, facility management, and specialized cleaning across the Kingdom of Saudi Arabia.">
+  <meta name="keywords" content="AMA Contracting Company, شركة AMA للمقاولات, manpower contracting Saudi Arabia, facility management KSA, cleaning services, construction workforce">
+  <meta property="og:title" content="AMA Contracting Company | Integrated Contracting &amp; Facility Solutions">
+  <meta property="og:description" content="Coordinated contracting, workforce supply, cleaning, and facility management across the Kingdom of Saudi Arabia.">
+  <meta property="og:type" content="website">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://asprimecontracting.com/">
+
+  <!-- Favicon: AMA Logo -->
+  <link rel="icon" type="image/jpeg" href="assets/images/ama-logo.jpeg">
+
+  <!-- Google Fonts: Luxury Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
+
+  <!-- AMA Design System -->
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
-        <div class="container-fluid">
-            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
-                <img src="assets/images/logo.jpg" alt="AS Prime Logo" style="height: 35px; margin-right: 10px;">
-                <span>AS Prime Contracting Company</span>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="about.html">About Us</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="services.html">Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="projects.html">Projects</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Contact</a>
-                    </li>
-                </ul>
-            </div>
+
+<!-- ================================================================
+     STICKY NAVIGATION BAR
+     ================================================================ -->
+<nav id="navbar" role="navigation" aria-label="Main Navigation">
+  <div class="container">
+    <div class="nav-inner">
+
+      <!-- Brand -->
+      <a href="#home" class="nav-brand" aria-label="AMA Contracting Company — Home">
+        <div class="nav-logo-wrap">
+          <img src="assets/images/ama-logo-without-bg.png"
+               onerror="this.src='assets/images/ama-logo.jpeg'"
+               alt="AMA Contracting Company Logo"
+               class="nav-logo">
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero-section d-flex align-items-center justify-content-center position-relative overflow-hidden">
-        <div class="hero-content text-center text-white position-relative z-3">
-            <h1 class="display-3 fw-bold mb-3">AS Prime Contracting Company - Modern Construction Excellence</h1>
-            <p class="lead fs-5 mb-4">Building the Future with Precision, Innovation, and Expertise</p>
-            <a href="projects.html" class="btn btn-gold btn-lg me-3">
-                <i class="fas fa-arrow-right me-2"></i>View Our Projects
-            </a>
-            <a href="contact.html" class="btn btn-outline-light btn-lg">
-                Get in Touch
-            </a>
+        <div class="nav-brand-name">
+          AMA Contracting Company
         </div>
-        <!-- Decorative Wave Shape (curved divider) -->
-        <svg class="hero-wave position-absolute bottom-0 start-0" viewBox="0 0 1200 120" preserveAspectRatio="none">
-            <path d="M0,50 Q300,0 600,50 T1200,50 L1200,120 L0,120 Z" fill="#f8f9fa"></path>
-        </svg>
-    </section>
+      </a>
 
-    <!-- Services Overview Section -->
-    <section class="services-overview section-padding bg-light">
-        <div class="container">
-            <div class="row mb-5 text-center">
-                <div class="col-lg-8 mx-auto">
-                    <h2 class="section-title mb-3">Our Core Services</h2>
-                    <p class="text-muted fs-5">We deliver comprehensive construction solutions tailored to your vision and requirements</p>
-                </div>
-            </div>
-            
-            <div class="row g-4">
-                <!-- Service Card 1 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="service-card h-100 shadow-sm border-0 rounded-lg overflow-hidden transition-all">
-                        <div class="service-icon bg-gold-gradient text-white d-flex align-items-center justify-content-center mb-3">
-                            <i class="fas fa-hammer fa-3x"></i>
-                        </div>
-                        <h4 class="mb-3">Construction & Development</h4>
-                        <p class="text-muted">Expert construction management and execution of residential and commercial projects with cutting-edge techniques and quality assurance.</p>
-                        <a href="services.html" class="text-gold fw-bold text-decoration-none">Learn More <i class="fas fa-arrow-right ms-2"></i></a>
-                    </div>
-                </div>
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#home" class="nav-link active" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-i18n="nav.about">About</a></li>
+        <li><a href="#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+        <li><a href="#process" class="nav-link" data-i18n="nav.process">Process</a></li>
+        <li><a href="#sectors" class="nav-link" data-i18n="nav.sectors">Sectors</a></li>
+        <li><a href="#hse-qa" class="nav-link" data-i18n="nav.hse">HSE &amp; Quality</a></li>
+        <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+      </ul>
 
-                <!-- Service Card 2 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="service-card h-100 shadow-sm border-0 rounded-lg overflow-hidden transition-all">
-                        <div class="service-icon bg-gold-gradient text-white d-flex align-items-center justify-content-center mb-3">
-                            <i class="fas fa-city fa-3x"></i>
-                        </div>
-                        <h4 class="mb-3">Urban Planning & Masterplanning</h4>
-                        <p class="text-muted">Innovative urban development and masterplanning solutions that create sustainable communities and modern residential spaces.</p>
-                        <a href="services.html" class="text-gold fw-bold text-decoration-none">Learn More <i class="fas fa-arrow-right ms-2"></i></a>
-                    </div>
-                </div>
+      <!-- Actions -->
+      <div class="nav-actions">
+        <button class="lang-toggle" onclick="window.AMAi18n.toggleLanguage()" aria-label="Switch language">العربية</button>
+        <a href="#contact" class="btn-nav-cta" data-i18n="nav.cta">Request a Proposal</a>
+        <button class="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
 
-                <!-- Service Card 3 -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="service-card h-100 shadow-sm border-0 rounded-lg overflow-hidden transition-all">
-                        <div class="service-icon bg-gold-gradient text-white d-flex align-items-center justify-content-center mb-3">
-                            <i class="fas fa-layer-group fa-3x"></i>
-                        </div>
-                        <h4 class="mb-3">Specialized Roofing</h4>
-                        <p class="text-muted">Premium roofing solutions featuring iconic wavy architectural designs with superior durability and aesthetic appeal.</p>
-                        <a href="services.html" class="text-gold fw-bold text-decoration-none">Learn More <i class="fas fa-arrow-right ms-2"></i></a>
-                    </div>
-                </div>
-            </div>
+<!-- Mobile Drawer -->
+<div class="nav-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+  <ul role="list">
+    <li><a href="#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+    <li><a href="#about" class="nav-link" data-i18n="nav.about">About</a></li>
+    <li><a href="#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+    <li><a href="#process" class="nav-link" data-i18n="nav.process">Process</a></li>
+    <li><a href="#sectors" class="nav-link" data-i18n="nav.sectors">Sectors</a></li>
+    <li><a href="#hse-qa" class="nav-link" data-i18n="nav.hse">HSE &amp; Quality</a></li>
+    <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+  </ul>
+  <div class="nav-drawer-actions">
+    <button class="lang-toggle" onclick="window.AMAi18n.toggleLanguage()">العربية</button>
+    <a href="#contact" class="btn-primary" data-i18n="nav.cta">Request a Proposal</a>
+  </div>
+</div>
+
+
+<!-- ================================================================
+     SECTION 1: HERO
+     ================================================================ -->
+<section id="home">
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="hero-geo" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow reveal" data-i18n="hero.eyebrow">
+      SAUDI VISION 2030 ALIGNED • INTEGRATED CONTRACTING &amp; FACILITY SOLUTIONS
+    </div>
+
+    <h1 class="hero-h1 reveal">
+      <em data-i18n="hero.h1a">Where World-Class Ambition</em><br>
+      <span data-i18n="hero.h1b">Meets Elite Expertise</span>
+    </h1>
+
+    <p class="hero-sub reveal" data-i18n="hero.sub">
+      AMA Contracting Company delivers coordinated contracting, skilled workforce supply, specialized cleaning, and facility management across the Kingdom of Saudi Arabia.
+    </p>
+
+    <div class="hero-ctas reveal">
+      <a href="#services" class="btn-primary" data-i18n="hero.cta1">
+        Explore Our Services <i class="fas fa-arrow-right arrow-icon"></i>
+      </a>
+      <a href="#contact" class="btn-secondary" data-i18n="hero.cta2">
+        Contact Our Team
+      </a>
+    </div>
+  </div>
+
+  <!-- Hero Pillars Strip -->
+  <div class="hero-pillars" aria-label="Core pillars">
+    <div class="hero-pillar">
+      <span class="hero-pillar-num" data-i18n="hero.p1num">01</span>
+      <span class="hero-pillar-text" data-i18n="hero.p1text">Integrated Service Coordination</span>
+    </div>
+    <div class="hero-pillar">
+      <span class="hero-pillar-num" data-i18n="hero.p2num">02</span>
+      <span class="hero-pillar-text" data-i18n="hero.p2text">Workforce-Led Operational Support</span>
+    </div>
+    <div class="hero-pillar">
+      <span class="hero-pillar-num" data-i18n="hero.p3num">03</span>
+      <span class="hero-pillar-text" data-i18n="hero.p3text">Responsive Client Communication</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 2: ABOUT
+     ================================================================ -->
+<section id="about" class="section-light">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Photo -->
+      <div class="about-photo-wrap reveal">
+        <img src="assets/images/construction-eng.avif"
+             alt="Construction engineers reviewing blueprints"
+             class="about-photo"
+             loading="lazy"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="about-photo-placeholder" style="display:none;">🏗️</div>
+        <div class="about-badge">
+          <span class="about-badge-num" data-i18n="about.badgeNum">KSA</span>
+          <span class="about-badge-label" data-i18n="about.badgeLabel">Established · 2020</span>
         </div>
-    </section>
+      </div>
 
-    <!-- Featured Projects Section -->
-    <section class="featured-projects section-padding">
-        <div class="container">
-            <div class="row mb-5 text-center">
-                <div class="col-lg-8 mx-auto">
-                    <h2 class="section-title mb-3">Featured Projects</h2>
-                    <p class="text-muted fs-5">Showcasing our portfolio of exceptional construction projects</p>
-                </div>
-            </div>
-
-            <div class="row g-4">
-                <!-- Project 1 -->
-                <div class="col-lg-6">
-                    <div class="project-card shadow-sm border-0 rounded-lg overflow-hidden">
-                        <div class="project-image" style="height: 300px; background-size: cover; background-position: center; background-image: url('assets/images/project1.jpeg');">
-                        </div>
-                        <div class="project-info p-4">
-                            <h4>SOUQ 7 Jeddah</h4>
-                            <p class="text-muted mb-3">A landmark commercial destination in Jeddah featuring a distinctive wavy gold-toned roof and premium retail and business spaces, delivered by AS Prime Contracting Company.</p>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <span class="badge bg-gold text-dark">Commercial</span>
-                                <a href="projects.html" class="text-gold fw-bold text-decoration-none">View Details <i class="fas fa-arrow-right ms-1"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="col-lg-6">
-                    <div class="project-card shadow-sm border-0 rounded-lg overflow-hidden">
-                        <div class="project-image" style="height: 300px; background-size: cover; background-position: center; background-image: url('assets/images/project2.png');">
-                        </div>
-                        <div class="project-info p-4">
-                            <h4>King Abdul Aziz South Terminal Jeddah</h4>
-                            <p class="text-muted mb-3">Key contracting works on the King Abdul Aziz South Terminal — delivering precision construction, sustainable design, and integrated infrastructure for this landmark project.</p>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <span class="badge bg-gold text-dark">Residential</span>
-                                <a href="projects.html" class="text-gold fw-bold text-decoration-none">View Details <i class="fas fa-arrow-right ms-1"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="text-center mt-5">
-                <a href="projects.html" class="btn btn-gold btn-lg">
-                    <i class="fas fa-images me-2"></i>View All Projects
-                </a>
-            </div>
+      <!-- Content -->
+      <div class="about-content reveal">
+        <span class="eyebrow" data-i18n="about.eyebrow">ABOUT AMA CONTRACTING COMPANY</span>
+        <h2 data-i18n="about.h2">Coordinated People. Reliable Support. Clear Delivery.</h2>
+        <p class="about-body" data-i18n="about.body">
+          AMA Contracting Company brings together contracting workforce support, specialized cleaning services, technical and mechanical assistance, and property maintenance through one coordinated operating approach. From requirement assessment to mobilization and ongoing site supervision, our focus is to make day-to-day service delivery clear, responsive, and dependable for organizations across the Saudi market.
+        </p>
+        <div class="about-cards">
+          <div class="about-card">
+            <div class="about-card-title" data-i18n="about.card1title">KSA-Wide Operations</div>
+            <div class="about-card-text" data-i18n="about.card1text">Serving commercial, industrial, and project sites across the Kingdom.</div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-title" data-i18n="about.card2title">Single-Point Coordination</div>
+            <div class="about-card-text" data-i18n="about.card2text">One accountable partner for manpower, maintenance, and facility care.</div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-title" data-i18n="about.card3title">Long-Term Partnerships</div>
+            <div class="about-card-text" data-i18n="about.card3text">Built on service quality, responsiveness, and operational continuity.</div>
+          </div>
         </div>
-    </section>
+      </div>
 
-    <!-- Wavy Divider (decorative) -->
-    <svg class="divider-wave" viewBox="0 0 1200 120" preserveAspectRatio="none">
-        <path d="M0,30 Q300,80 600,30 T1200,30 L1200,0 L0,0 Z" fill="#B8860B" opacity="0.1"></path>
-    </svg>
+    </div>
+  </div>
+</section>
 
-    <!-- CTA Section -->
-    <section class="cta-section section-padding bg-dark text-white">
-        <div class="container text-center">
-            <h2 class="mb-4">Ready to Build Your Dream Project?</h2>
-            <p class="fs-5 mb-4">Contact AS Prime Contracting today for consultation and exceptional service</p>
-            <a href="contact.html" class="btn btn-gold btn-lg">
-                <i class="fas fa-envelope me-2"></i>Start Your Project
-            </a>
+
+<!-- ================================================================
+     SECTION 3: VISION / MISSION / EXECUTIVE MESSAGE
+     ================================================================ -->
+<section id="vision" class="section-dark">
+  <div class="container">
+
+    <!-- Executive Quote -->
+    <div class="vision-quote-wrap reveal">
+      <div class="vision-2030-badge">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        <span data-i18n="vision.v2030badge">SAUDI VISION 2030 ALIGNED</span>
+      </div>
+      <span class="eyebrow" data-i18n="vision.eyebrow">LEADERSHIP & DIRECTION</span>
+      <blockquote class="vision-quote" data-i18n="vision.quote">
+        "At AMA Contracting Company, our mission is to deliver reliable, high-quality contracting, workforce, cleaning, and facility support solutions that empower organizations to achieve operational excellence. Inspired by the goals of Saudi Vision 2030, we are committed to building a future driven by innovation, sustainability, and national development. Integrity, professionalism, and a passion for excellence are at the heart of everything we do."
+      </blockquote>
+      <div class="vision-attr" data-i18n="vision.attr">Executive Leadership — AMA Contracting Company</div>
+    </div>
+
+    <!-- Vision & Mission Cards -->
+    <div class="vm-cards reveal">
+      <div class="vm-card">
+        <div class="vm-card-icon">👁️</div>
+        <div class="vm-card-title" data-i18n="vision.visionTitle">Our Vision</div>
+        <p class="vm-card-text" data-i18n="vision.visionText">
+          To be a trusted regional catalyst for superior contracting, facility, and workforce performance by combining human-centred service, responsible operations, and practical innovation.
+        </p>
+      </div>
+      <div class="vm-card">
+        <div class="vm-card-icon">🎯</div>
+        <div class="vm-card-title" data-i18n="vision.missionTitle">Our Mission</div>
+        <p class="vm-card-text" data-i18n="vision.missionText">
+          To support clients with coordinated people, reliable processes, and responsive service delivery that helps assets, projects, and workplaces operate safely, efficiently, and consistently.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 4: CORE VALUES & WHY CHOOSE AMA
+     ================================================================ -->
+<section id="values" class="section-tint">
+  <div class="container">
+    <div class="values-header reveal">
+      <span class="eyebrow" data-i18n="values.eyebrow">OUR FOUNDATIONS</span>
+      <h2 data-i18n="values.h2">The Values We Work By</h2>
+    </div>
+
+    <div class="values-grid">
+      <div class="value-card reveal">
+        <span class="value-num" data-i18n="values.v1num">01</span>
+        <div class="value-icon">🛡️</div>
+        <div class="value-title" data-i18n="values.v1title">Safety</div>
+        <p class="value-text" data-i18n="values.v1text">Protect people and the workplace in every assignment.</p>
+      </div>
+      <div class="value-card reveal">
+        <span class="value-num" data-i18n="values.v2num">02</span>
+        <div class="value-icon">🤝</div>
+        <div class="value-title" data-i18n="values.v2title">Reliability</div>
+        <p class="value-text" data-i18n="values.v2text">Deliver what has been agreed, every time.</p>
+      </div>
+      <div class="value-card reveal">
+        <span class="value-num" data-i18n="values.v3num">03</span>
+        <div class="value-icon">⚖️</div>
+        <div class="value-title" data-i18n="values.v3title">Accountability</div>
+        <p class="value-text" data-i18n="values.v3text">Take ownership of actions and outcomes.</p>
+      </div>
+      <div class="value-card reveal">
+        <span class="value-num" data-i18n="values.v4num">04</span>
+        <div class="value-icon">🏆</div>
+        <div class="value-title" data-i18n="values.v4title">Quality</div>
+        <p class="value-text" data-i18n="values.v4text">Maintain consistent service standards.</p>
+      </div>
+      <div class="value-card reveal">
+        <span class="value-num" data-i18n="values.v5num">05</span>
+        <div class="value-icon">⚡</div>
+        <div class="value-title" data-i18n="values.v5title">Responsiveness</div>
+        <p class="value-text" data-i18n="values.v5text">Act promptly and communicate clearly.</p>
+      </div>
+      <div class="value-card reveal">
+        <span class="value-num" data-i18n="values.v6num">06</span>
+        <div class="value-icon">🌟</div>
+        <div class="value-title" data-i18n="values.v6title">Respect</div>
+        <p class="value-text" data-i18n="values.v6text">Work professionally with clients and teams.</p>
+      </div>
+    </div>
+
+    <!-- Why Choose AMA Banner -->
+    <div class="why-banner reveal">
+      <h3 data-i18n="values.whyH3">Beyond Maintenance. Beyond Expectations.</h3>
+      <p class="why-banner-sub" data-i18n="values.whySub">Three principles that define how we show up for our clients.</p>
+      <div class="why-pillars">
+        <div class="why-pillar">
+          <span class="why-pillar-label" data-i18n="values.wp1label">WE SIMPLIFY</span>
+          <span class="why-pillar-text" data-i18n="values.wp1text">Coordinated end-to-end support under one accountable partner.</span>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-dark text-white py-5 border-top border-secondary">
-        <div class="container">
-            <div class="row g-4">
-                <!-- Company Info -->
-                <div class="col-md-4">
-                    <h5 class="mb-3">
-                        <img src="assets/images/logo.jpg" alt="AS Prime Logo" style="height: 25px; margin-right: 8px; display: inline-block;">AS Prime Contracting Company
-                    </h5>
-                    <p class="text-muted">Professional construction and urban planning solutions Building excellence in Saudi Arabia.</p>
-                    <div class="social-links">
-                        <a href="#" class="text-gold me-3"><i class="fab fa-facebook fa-lg"></i></a>
-                        <a href="#" class="text-gold me-3"><i class="fab fa-linkedin fa-lg"></i></a>
-                        <a href="#" class="text-gold"><i class="fab fa-twitter fa-lg"></i></a>
-                    </div>
-                </div>
-
-                <!-- Quick Links -->
-                <div class="col-md-4">
-                    <h5 class="mb-3">Quick Links</h5>
-                    <ul class="list-unstyled">
-                        <li class="mb-2"><a href="about.html" class="text-muted text-decoration-none">About Us</a></li>
-                        <li class="mb-2"><a href="services.html" class="text-muted text-decoration-none">Services</a></li>
-                        <li class="mb-2"><a href="projects.html" class="text-muted text-decoration-none">Projects</a></li>
-                        <li><a href="contact.html" class="text-muted text-decoration-none">Contact</a></li>
-                    </ul>
-                </div>
-
-                <!-- Contact Info -->
-                <div class="col-md-4">
-                    <h5 class="mb-3">Contact Information</h5>
-                    <p class="text-muted mb-2">
-                        <i class="fas fa-map-marker-alt me-2 text-gold"></i>
-                        Al-Thaghr District, Jeddah<br>
-                        <span style="margin-left: 24px;">Saudi Arabia</span>
-                    </p>
-                    <p class="text-muted mb-0">
-                        <i class="fas fa-phone me-2 text-gold"></i>
-                        <a href="tel:+966509987947" class="text-muted text-decoration-none">+966 509987947</a>
-                    </p>
-                </div>
-            </div>
-
-            <hr class="border-secondary my-4">
-
-            <div class="row align-items-center">
-                <div class="col-md-6 text-muted small">
-                    <p>&copy; 2024 AS Prime Contracting Company. All rights reserved.</p>
-                </div>
-                <div class="col-md-6 text-end text-muted small">
-                    <p>Professional Construction | Urban Planning | Specialized Roofing</p>
-                </div>
-            </div>
+        <div class="why-pillar">
+          <span class="why-pillar-label" data-i18n="values.wp2label">WE OPTIMIZE</span>
+          <span class="why-pillar-text" data-i18n="values.wp2text">Practical deployment around your exact requirements.</span>
         </div>
-    </footer>
+        <div class="why-pillar">
+          <span class="why-pillar-label" data-i18n="values.wp3label">WE PROTECT</span>
+          <span class="why-pillar-text" data-i18n="values.wp3text">Safety, continuity, and transparent communication always.</span>
+        </div>
+      </div>
+    </div>
 
-    <!-- Bootstrap 5 JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    
-    <!-- Custom JS -->
-    <script src="assets/js/script.js"></script>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 5: SERVICES (Interactive Tabs)
+     ================================================================ -->
+<section id="services" class="section-charcoal">
+  <div class="container">
+    <div class="services-header reveal">
+      <span class="eyebrow" data-i18n="services.eyebrow">INTEGRATED SERVICES PORTFOLIO</span>
+      <h2 data-i18n="services.h2">Six Core Service Divisions</h2>
+      <p data-i18n="services.sub">Click any division to explore our full scope of coordinated, site-ready service capabilities.</p>
+    </div>
+
+    <!-- Division Tabs -->
+    <div class="service-tabs reveal" role="tablist">
+      <button class="service-tab active" role="tab" aria-selected="true" data-tab="svc-d1" data-i18n="services.tab1">Manpower</button>
+      <button class="service-tab" role="tab" aria-selected="false" data-tab="svc-d2" data-i18n="services.tab2">Construction</button>
+      <button class="service-tab" role="tab" aria-selected="false" data-tab="svc-d3" data-i18n="services.tab3">Technical</button>
+      <button class="service-tab" role="tab" aria-selected="false" data-tab="svc-d4" data-i18n="services.tab4">Facility Mgmt</button>
+      <button class="service-tab" role="tab" aria-selected="false" data-tab="svc-d5" data-i18n="services.tab5">Cleaning</button>
+      <button class="service-tab" role="tab" aria-selected="false" data-tab="svc-d6" data-i18n="services.tab6">Logistics</button>
+    </div>
+
+    <!-- Service Panels -->
+    <div class="service-panels">
+
+      <!-- D1: Manpower -->
+      <div id="svc-d1" class="service-panel active" role="tabpanel">
+        <div class="service-panel-img">
+          <img src="assets/images/manpower.avif"
+               alt="Manpower contracting — professional workforce"
+               loading="lazy"
+               onerror="this.parentElement.classList.add('placeholder-fallback')">
+        </div>
+        <div class="service-panel-content">
+          <span class="service-panel-num" data-i18n="services.d1num">DIVISION 01</span>
+          <h3 class="service-panel-title" data-i18n="services.d1title">Manpower Contracting</h3>
+          <div class="service-panel-ar" data-i18n="services.d1title">مقاولات القوى العاملة</div>
+          <p class="service-panel-summary" data-i18n="services.d1summary">
+            Flexible, organized workforce support structured around agreed roles, site locations, assignment durations, and supervision requirements.
+          </p>
+          <div class="service-offerings">
+            <div class="service-offering-item" data-i18n="services.d1o1">Short- or long-duration workforce agreements</div>
+            <div class="service-offering-item" data-i18n="services.d1o2">Skilled &amp; Technical trades — technicians and specialized roles</div>
+            <div class="service-offering-item" data-i18n="services.d1o3">Construction &amp; Mechanical site personnel</div>
+            <div class="service-offering-item" data-i18n="services.d1o4">General &amp; Operational support — general workers and drivers</div>
+            <div class="service-offering-item" data-i18n="services.d1o5">Operational follow-up &amp; replacement coordination</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- D2: Construction -->
+      <div id="svc-d2" class="service-panel" role="tabpanel">
+        <div class="service-panel-img">
+          <img src="assets/images/construction-eng.avif"
+               alt="Construction workforce support"
+               loading="lazy">
+        </div>
+        <div class="service-panel-content">
+          <span class="service-panel-num" data-i18n="services.d2num">DIVISION 02</span>
+          <h3 class="service-panel-title" data-i18n="services.d2title">Construction Workforce Support</h3>
+          <div class="service-panel-ar" data-i18n="services.d2title">دعم القوى العاملة للإنشاءات</div>
+          <p class="service-panel-summary" data-i18n="services.d2summary">
+            Practical, site-ready personnel support organized around active construction fronts, client schedules, and site safety controls.
+          </p>
+          <div class="service-offerings">
+            <div class="service-offering-item" data-i18n="services.d2o1">Civil and general site support</div>
+            <div class="service-offering-item" data-i18n="services.d2o2">Concrete and masonry activity support</div>
+            <div class="service-offering-item" data-i18n="services.d2o3">Finishing and installation workforce support</div>
+            <div class="service-offering-item" data-i18n="services.d2o4">Pre-deployment briefing, PPE compliance &amp; site supervision</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- D3: Technical -->
+      <div id="svc-d3" class="service-panel" role="tabpanel">
+        <div class="service-panel-img">
+          <img src="assets/images/technical.avif"
+               alt="Technical and mechanical services"
+               loading="lazy">
+        </div>
+        <div class="service-panel-content">
+          <span class="service-panel-num" data-i18n="services.d3num">DIVISION 03</span>
+          <h3 class="service-panel-title" data-i18n="services.d3title">Technical &amp; Mechanical Services</h3>
+          <div class="service-panel-ar" data-i18n="services.d3title">الخدمات الفنية والميكانيكية</div>
+          <p class="service-panel-summary" data-i18n="services.d3summary">
+            Coordinated technical and mechanical personnel supporting facilities, industrial equipment, and routine maintenance tasks within strict site procedures.
+          </p>
+          <div class="service-offerings">
+            <div class="service-offering-item" data-i18n="services.d3o1">Mechanical and equipment assistance</div>
+            <div class="service-offering-item" data-i18n="services.d3o2">Routine technical support</div>
+            <div class="service-offering-item" data-i18n="services.d3o3">Maintenance activity assistance</div>
+            <div class="service-offering-item" data-i18n="services.d3o4">Site-coordinated technical roles</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- D4: Facility Management -->
+      <div id="svc-d4" class="service-panel" role="tabpanel">
+        <div class="service-panel-img">
+          <img src="assets/images/hero-image.avif"
+               alt="Facility management and property maintenance"
+               loading="lazy">
+        </div>
+        <div class="service-panel-content">
+          <span class="service-panel-num" data-i18n="services.d4num">DIVISION 04</span>
+          <h3 class="service-panel-title" data-i18n="services.d4title">Facility Management &amp; Property Maintenance</h3>
+          <div class="service-panel-ar" data-i18n="services.d4title">إدارة المرافق وصيانة العقارات</div>
+          <p class="service-panel-summary" data-i18n="services.d4summary">
+            Preserving the condition, continuity, and usability of commercial, residential, and occupied properties through proactive daily care.
+          </p>
+          <div class="service-offerings">
+            <div class="service-offering-item" data-i18n="services.d4o1">Routine facility support &amp; scheduled checks</div>
+            <div class="service-offering-item" data-i18n="services.d4o2">Minor maintenance assistance</div>
+            <div class="service-offering-item" data-i18n="services.d4o3">Inspection and issue reporting</div>
+            <div class="service-offering-item" data-i18n="services.d4o4">Coordination with specialist service providers</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- D5: Cleaning -->
+      <div id="svc-d5" class="service-panel" role="tabpanel">
+        <div class="service-panel-img">
+          <img src="assets/images/cleaner-worker.jpg"
+               alt="Specialized cleaning services"
+               loading="lazy">
+        </div>
+        <div class="service-panel-content">
+          <span class="service-panel-num" data-i18n="services.d5num">DIVISION 05</span>
+          <h3 class="service-panel-title" data-i18n="services.d5title">Specialized Cleaning Services</h3>
+          <div class="service-panel-ar" data-i18n="services.d5title">خدمات التنظيف المتخصصة</div>
+          <p class="service-panel-summary" data-i18n="services.d5summary">
+            Organized, supervised cleaning teams tailored to facility type, operating hours, hygiene standards, and public safety.
+          </p>
+          <div class="service-offerings">
+            <div class="service-offering-item" data-i18n="services.d5o1">Mall &amp; Retail Cleaning — entrances, common areas, floor care, washrooms</div>
+            <div class="service-offering-item" data-i18n="services.d5o2">Warehouse &amp; Industrial Cleaning — large floor-area and dust-control routines</div>
+            <div class="service-offering-item" data-i18n="services.d5o3">Hospital &amp; Healthcare Cleaning — strict infection-control protocol adherence</div>
+            <div class="service-offering-item" data-i18n="services.d5o4">High-Rise Building &amp; Glass Cleaning — planned façade and elevated access cleaning</div>
+            <div class="service-offering-item" data-i18n="services.d5o5">Routine &amp; Commercial Cleaning — scheduled daily/deep cleaning teams</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- D6: Logistics -->
+      <div id="svc-d6" class="service-panel" role="tabpanel">
+        <div class="service-panel-img">
+          <img src="assets/images/logistics.jpeg"
+               alt="Hospitality, logistics and support services"
+               loading="lazy">
+        </div>
+        <div class="service-panel-content">
+          <span class="service-panel-num" data-i18n="services.d6num">DIVISION 06</span>
+          <h3 class="service-panel-title" data-i18n="services.d6title">Hospitality, Logistics &amp; Support Services</h3>
+          <div class="service-panel-ar" data-i18n="services.d6title">الضيافة والخدمات اللوجستية والدعم الإضافي</div>
+          <p class="service-panel-summary" data-i18n="services.d6summary">
+            People-led operational support spanning warehouse logistics, hospitality staffing, event execution, and pest control.
+          </p>
+          <div class="service-offerings">
+            <div class="service-offering-item" data-i18n="services.d6o1">Loading, Unloading &amp; Logistics Manpower — warehouse and driver support</div>
+            <div class="service-offering-item" data-i18n="services.d6o2">Hotel &amp; Restaurant Staffing — front- and back-of-house hospitality roles</div>
+            <div class="service-offering-item" data-i18n="services.d6o3">Catering &amp; Event Management Support — organized event and banquet personnel</div>
+            <div class="service-offering-item" data-i18n="services.d6o4">Pest Control Support — coordinated pest management under approved methods</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /.service-panels -->
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 6: PROCESS / WORKFORCE SUPPLY MODEL
+     ================================================================ -->
+<section id="process" class="section-light">
+  <div class="container">
+    <div class="process-header reveal">
+      <span class="eyebrow" data-i18n="process.eyebrow">OPERATIONAL EXCELLENCE</span>
+      <h2 data-i18n="process.h2">Our Delivery Framework</h2>
+    </div>
+
+    <div class="process-tabs-wrap reveal" role="tablist">
+      <button class="process-tab active" role="tab" data-tab="proc-service" data-i18n="process.tab1">7-Step Service Delivery</button>
+      <button class="process-tab" role="tab" data-tab="proc-supply" data-i18n="process.tab2">6-Stage Workforce Supply</button>
+    </div>
+
+    <!-- Tab A: 7-Step Service Delivery -->
+    <div id="proc-service" class="process-panel active" role="tabpanel">
+      <div class="process-step reveal">
+        <span class="process-step-num" data-i18n="process.ps1num">01</span>
+        <div class="process-step-title" data-i18n="process.ps1title">Enquiry</div>
+        <p class="process-step-text" data-i18n="process.ps1text">Receive initial requirement</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-step-num" data-i18n="process.ps2num">02</span>
+        <div class="process-step-title" data-i18n="process.ps2title">Assessment</div>
+        <p class="process-step-text" data-i18n="process.ps2text">Clarify scope, location, timing &amp; constraints</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-step-num" data-i18n="process.ps3num">03</span>
+        <div class="process-step-title" data-i18n="process.ps3title">Planning</div>
+        <p class="process-step-text" data-i18n="process.ps3text">Define service &amp; deployment approach</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-step-num" data-i18n="process.ps4num">04</span>
+        <div class="process-step-title" data-i18n="process.ps4title">Mobilization</div>
+        <p class="process-step-text" data-i18n="process.ps4text">Prepare people, documents &amp; site reporting</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-step-num" data-i18n="process.ps5num">05</span>
+        <div class="process-step-title" data-i18n="process.ps5title">Delivery</div>
+        <p class="process-step-text" data-i18n="process.ps5text">Perform agreed operational activities</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-step-num" data-i18n="process.ps6num">06</span>
+        <div class="process-step-title" data-i18n="process.ps6title">Supervision &amp; Reporting</div>
+        <p class="process-step-text" data-i18n="process.ps6text">Follow service status &amp; feedback</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-step-num" data-i18n="process.ps7num">07</span>
+        <div class="process-step-title" data-i18n="process.ps7title">Improvement</div>
+        <p class="process-step-text" data-i18n="process.ps7text">Address issues &amp; refine agreed actions</p>
+      </div>
+    </div>
+
+    <!-- Tab B: 6-Stage Workforce Supply -->
+    <div id="proc-supply" class="process-panel" role="tabpanel">
+      <div class="process-step reveal">
+        <span class="process-step-num" data-i18n="process.ws1num">01</span>
+        <div class="process-step-title" data-i18n="process.ws1title">Requirement Assessment</div>
+        <p class="process-step-text" data-i18n="process.ws1text">Confirm roles, quantity, timing &amp; environment</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-step-num" data-i18n="process.ws2num">02</span>
+        <div class="process-step-title" data-i18n="process.ws2title">Selection</div>
+        <p class="process-step-text" data-i18n="process.ws2text">Match personnel to stated requirements</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-step-num" data-i18n="process.ws3num">03</span>
+        <div class="process-step-title" data-i18n="process.ws3title">Verification</div>
+        <p class="process-step-text" data-i18n="process.ws3text">Review identity &amp; role qualification documents</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-step-num" data-i18n="process.ws4num">04</span>
+        <div class="process-step-title" data-i18n="process.ws4title">Onboarding</div>
+        <p class="process-step-text" data-i18n="process.ws4text">Communicate assignment, conduct &amp; safety expectations</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-step-num" data-i18n="process.ws5num">05</span>
+        <div class="process-step-title" data-i18n="process.ws5title">Deployment</div>
+        <p class="process-step-text" data-i18n="process.ws5text">Coordinate reporting, site access &amp; arrival</p>
+      </div>
+      <div class="process-step reveal">
+        <span class="process-step-num" data-i18n="process.ws6num">06</span>
+        <div class="process-step-title" data-i18n="process.ws6title">Monitoring</div>
+        <p class="process-step-text" data-i18n="process.ws6text">Track attendance, performance &amp; ongoing support</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 7: SECTORS
+     ================================================================ -->
+<section id="sectors" class="section-dark">
+  <div class="container">
+    <div class="sectors-header reveal">
+      <span class="eyebrow" data-i18n="sectors.eyebrow">SECTORS WE SERVE</span>
+      <h2 data-i18n="sectors.h2">Eight Core Industry Sectors</h2>
+    </div>
+
+    <div class="sectors-grid">
+      <div class="sector-card reveal">
+        <span class="sector-icon">🏗️</span>
+        <span class="sector-num" data-i18n="sectors.s1num">01</span>
+        <div class="sector-title" data-i18n="sectors.s1title">Construction &amp; Project Sites</div>
+      </div>
+      <div class="sector-card reveal">
+        <span class="sector-icon">🏢</span>
+        <span class="sector-num" data-i18n="sectors.s2num">02</span>
+        <div class="sector-title" data-i18n="sectors.s2title">Commercial Properties &amp; Offices</div>
+      </div>
+      <div class="sector-card reveal">
+        <span class="sector-icon">🛍️</span>
+        <span class="sector-num" data-i18n="sectors.s3num">03</span>
+        <div class="sector-title" data-i18n="sectors.s3title">Malls &amp; Retail Environments</div>
+      </div>
+      <div class="sector-card reveal">
+        <span class="sector-icon">📦</span>
+        <span class="sector-num" data-i18n="sectors.s4num">04</span>
+        <div class="sector-title" data-i18n="sectors.s4title">Warehouses &amp; Logistics Facilities</div>
+      </div>
+      <div class="sector-card reveal">
+        <span class="sector-icon">🏥</span>
+        <span class="sector-num" data-i18n="sectors.s5num">05</span>
+        <div class="sector-title" data-i18n="sectors.s5title">Healthcare Facilities</div>
+      </div>
+      <div class="sector-card reveal">
+        <span class="sector-icon">🏨</span>
+        <span class="sector-num" data-i18n="sectors.s6num">06</span>
+        <div class="sector-title" data-i18n="sectors.s6title">Hospitality &amp; Events</div>
+      </div>
+      <div class="sector-card reveal">
+        <span class="sector-icon">🏘️</span>
+        <span class="sector-num" data-i18n="sectors.s7num">07</span>
+        <div class="sector-title" data-i18n="sectors.s7title">Residential &amp; Managed Properties</div>
+      </div>
+      <div class="sector-card reveal">
+        <span class="sector-icon">⚙️</span>
+        <span class="sector-num" data-i18n="sectors.s8num">08</span>
+        <div class="sector-title" data-i18n="sectors.s8title">Industrial Support Environments</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 8: HSE & QUALITY ASSURANCE
+     ================================================================ -->
+<section id="hse-qa" class="section-light">
+  <div class="container">
+    <div class="hse-header reveal">
+      <span class="eyebrow" data-i18n="hse.eyebrow">SAFETY & QUALITY STANDARDS</span>
+      <h2 data-i18n="hse.h2">HSE, PPE &amp; Quality Assurance</h2>
+    </div>
+
+    <div class="hse-grid">
+
+      <!-- Left: HSE -->
+      <div class="hse-pillar reveal">
+        <div class="hse-pillar-icon">🦺</div>
+        <div class="hse-pillar-title" data-i18n="hse.hse_title">HSE, PPE &amp; Safe Working Practices</div>
+        <div class="hse-pillar-motto" data-i18n="hse.hse_motto">
+          "Safety is a shared responsibility. Follow instructions. Speak up. Work safely."
+        </div>
+        <div class="hse-standards">
+          <div class="hse-standard">
+            <span class="hse-standard-num">1</span>
+            <span data-i18n="hse.hse_s1">Site induction &amp; task awareness</span>
+          </div>
+          <div class="hse-standard">
+            <span class="hse-standard-num">2</span>
+            <span data-i18n="hse.hse_s2">Mandatory PPE compliance</span>
+          </div>
+          <div class="hse-standard">
+            <span class="hse-standard-num">3</span>
+            <span data-i18n="hse.hse_s3">Toolbox talks &amp; supervisor observation</span>
+          </div>
+          <div class="hse-standard">
+            <span class="hse-standard-num">4</span>
+            <span data-i18n="hse.hse_s4">Prompt hazard &amp; incident reporting</span>
+          </div>
+          <div class="hse-standard">
+            <span class="hse-standard-num">5</span>
+            <span data-i18n="hse.hse_s5">Full adherence to client site controls</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: QA -->
+      <div class="hse-pillar reveal">
+        <div class="hse-pillar-icon">✅</div>
+        <div class="hse-pillar-title" data-i18n="hse.qa_title">Quality Assurance &amp; Inspection</div>
+        <div class="hse-pillar-motto" data-i18n="hse.qa_motto">
+          "Quality is built through people, process, and communication. We listen, we act, and we follow through."
+        </div>
+        <div class="hse-standards">
+          <div class="hse-standard">
+            <span class="hse-standard-num">1</span>
+            <span data-i18n="hse.qa_s1">Define clear service expectations</span>
+          </div>
+          <div class="hse-standard">
+            <span class="hse-standard-num">2</span>
+            <span data-i18n="hse.qa_s2">Inspect work actively during delivery</span>
+          </div>
+          <div class="hse-standard">
+            <span class="hse-standard-num">3</span>
+            <span data-i18n="hse.qa_s3">Record &amp; transparently communicate issues</span>
+          </div>
+          <div class="hse-standard">
+            <span class="hse-standard-num">4</span>
+            <span data-i18n="hse.qa_s4">Correct agreed deficiencies promptly</span>
+          </div>
+          <div class="hse-standard">
+            <span class="hse-standard-num">5</span>
+            <span data-i18n="hse.qa_s5">Follow up systematically with client feedback</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 9: PARTNER WITH CONFIDENCE
+     ================================================================ -->
+<section id="partner" class="section-charcoal">
+  <div class="container">
+    <div class="partner-header reveal">
+      <span class="eyebrow" data-i18n="partner.eyebrow">PARTNER WITH CONFIDENCE</span>
+      <h2 data-i18n="partner.h2">Why Organizations Trust AMA Contracting</h2>
+      <p style="font-family:'Plus Jakarta Sans',system-ui,sans-serif; color:var(--text-light-muted); font-size:1rem; max-width:560px; margin-inline:auto; margin-top:12px;" data-i18n="partner.sub">Four pillars that anchor every client engagement.</p>
+    </div>
+
+    <div class="trust-bar reveal">
+      <div class="trust-item">
+        <div class="trust-icon">👷</div>
+        <div class="trust-title" data-i18n="partner.t1title">Dedicated Site Supervision</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🦺</div>
+        <div class="trust-title" data-i18n="partner.t2title">Strict HSE &amp; PPE Compliance</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">⚡</div>
+        <div class="trust-title" data-i18n="partner.t3title">Rapid Workforce Mobilization</div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">📋</div>
+        <div class="trust-title" data-i18n="partner.t4title">Transparent Service Reporting</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SECTION 10: CONTACT & PROPOSAL FORM
+     ================================================================ -->
+<section id="contact" class="section-dark">
+  <div class="container">
+    <div class="contact-header reveal">
+      <span class="eyebrow" data-i18n="contact.eyebrow">GET IN TOUCH</span>
+      <h2 data-i18n="contact.h2">Let Us Support Your Next Operational Requirement</h2>
+      <p data-i18n="contact.sub">Reach out for a proposal, consultation, or general inquiry. We respond promptly.</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <!-- Left: Contact Info -->
+      <div class="reveal">
+        <div class="contact-info-title" data-i18n="contact.info_title">Direct Contact</div>
+        <div class="contact-cards">
+
+          <div class="contact-card">
+            <div class="contact-card-icon">🏢</div>
+            <div>
+              <span class="contact-card-label" data-i18n="contact.card1label">Company</span>
+              <div class="contact-card-value" data-i18n="contact.card1value">AMA Contracting Company</div>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon">📱</div>
+            <div>
+              <span class="contact-card-label" data-i18n="contact.card2label">Phone / WhatsApp</span>
+              <div class="contact-card-value">
+                <a href="tel:+966575621102" dir="ltr">0575621102</a>
+                &nbsp;|&nbsp;
+                <a href="https://wa.me/966575621102" target="_blank" rel="noopener">WhatsApp</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon">✉️</div>
+            <div>
+              <span class="contact-card-label" data-i18n="contact.card3label">Email Address</span>
+              <div class="contact-card-value">
+                <a href="mailto:Infoprime282@gmail.com" dir="ltr">Infoprime282@gmail.com</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon">📍</div>
+            <div>
+              <span class="contact-card-label" data-i18n="contact.card4label">Operating Region</span>
+              <div class="contact-card-value" data-i18n="contact.card4value">Kingdom of Saudi Arabia</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right: Proposal Form -->
+      <div class="contact-form-wrap reveal">
+        <h3 class="contact-form-title" data-i18n="contact.form_title">Request a Proposal</h3>
+
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="f-name" data-i18n="contact.f_name">Full Name</label>
+              <input type="text" id="f-name" class="form-input" required
+                     data-i18n-placeholder="placeholders.f_name"
+                     placeholder="Your full name">
+              <div class="form-error-msg">Required field</div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="f-company" data-i18n="contact.f_company">Company / Organization</label>
+              <input type="text" id="f-company" class="form-input" required
+                     data-i18n-placeholder="placeholders.f_company"
+                     placeholder="Your company or organization">
+              <div class="form-error-msg">Required field</div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="f-phone" data-i18n="contact.f_phone">Phone Number</label>
+              <input type="tel" id="f-phone" class="form-input" required dir="ltr"
+                     data-i18n-placeholder="placeholders.f_phone"
+                     placeholder="+966 XXXXXXXXX">
+              <div class="form-error-msg">Valid phone required</div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="f-email" data-i18n="contact.f_email">Email Address</label>
+              <input type="email" id="f-email" class="form-input" required dir="ltr"
+                     data-i18n-placeholder="placeholders.f_email"
+                     placeholder="your@email.com">
+              <div class="form-error-msg">Valid email required</div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-service" data-i18n="contact.f_service">Service Division</label>
+            <select id="f-service" class="form-select">
+              <option value="" data-i18n="contact.f_sopt0">Select service division</option>
+              <option value="manpower" data-i18n="contact.f_sopt1">Manpower Contracting</option>
+              <option value="construction" data-i18n="contact.f_sopt2">Construction Workforce</option>
+              <option value="technical" data-i18n="contact.f_sopt3">Technical &amp; Mechanical</option>
+              <option value="facility" data-i18n="contact.f_sopt4">Facility Management</option>
+              <option value="cleaning" data-i18n="contact.f_sopt5">Specialized Cleaning</option>
+              <option value="logistics" data-i18n="contact.f_sopt6">Hospitality &amp; Logistics</option>
+              <option value="general" data-i18n="contact.f_sopt7">General Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-details" data-i18n="contact.f_details">Project Details &amp; Requirements</label>
+            <textarea id="f-details" class="form-textarea"
+                      data-i18n-placeholder="placeholders.f_details"
+                      placeholder="Describe your project or requirements..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary form-submit">
+            <i class="fas fa-paper-plane" aria-hidden="true"></i>
+            <span data-i18n="contact.f_submit">Send Inquiry</span>
+          </button>
+
+          <div id="formFeedback" class="form-feedback" role="alert" aria-live="polite"></div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     FOOTER
+     ================================================================ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand column -->
+      <div>
+        <div class="nav-logo-wrap" style="display:inline-flex; margin-bottom:16px;">
+          <img src="assets/images/ama-logo-without-bg.png"
+               onerror="this.src='assets/images/ama-logo.jpeg'"
+               alt="AMA Contracting Company"
+               style="height:40px; width:auto;">
+        </div>
+        <div class="footer-brand-name">AMA Contracting Company</div>
+        <p class="footer-brand-stmt" data-i18n="footer.brand_stmt">
+          Coordinated contracting, workforce supply, cleaning, and facility management across the Kingdom of Saudi Arabia.
+        </p>
+      </div>
+
+      <!-- Navigation column -->
+      <div>
+        <div class="footer-col-title" data-i18n="footer.col2">Navigation</div>
+        <div class="footer-links">
+          <a href="#home" class="footer-link" data-i18n="footer.link_home">Home</a>
+          <a href="#about" class="footer-link" data-i18n="footer.link_about">About</a>
+          <a href="#services" class="footer-link" data-i18n="footer.link_services">Services</a>
+          <a href="#process" class="footer-link" data-i18n="footer.link_process">Process</a>
+          <a href="#sectors" class="footer-link" data-i18n="footer.link_sectors">Sectors</a>
+          <a href="#contact" class="footer-link" data-i18n="footer.link_contact">Contact</a>
+        </div>
+      </div>
+
+      <!-- Services column -->
+      <div>
+        <div class="footer-col-title" data-i18n="footer.col3">Services</div>
+        <div class="footer-links">
+          <a href="#services" class="footer-link" data-i18n="footer.svc1">Manpower Contracting</a>
+          <a href="#services" class="footer-link" data-i18n="footer.svc2">Construction Workforce</a>
+          <a href="#services" class="footer-link" data-i18n="footer.svc3">Technical &amp; Mechanical</a>
+          <a href="#services" class="footer-link" data-i18n="footer.svc4">Facility Management</a>
+          <a href="#services" class="footer-link" data-i18n="footer.svc5">Specialized Cleaning</a>
+          <a href="#services" class="footer-link" data-i18n="footer.svc6">Hospitality &amp; Logistics</a>
+        </div>
+      </div>
+
+      <!-- Contact column -->
+      <div>
+        <div class="footer-col-title" data-i18n="footer.col4">Contact</div>
+        <div class="footer-contact-items">
+          <div class="footer-contact-item">
+            <i class="fas fa-phone footer-contact-icon" aria-hidden="true"></i>
+            <a href="tel:+966575621102" dir="ltr">0575621102</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fab fa-whatsapp footer-contact-icon" aria-hidden="true"></i>
+            <a href="https://wa.me/966575621102" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope footer-contact-icon" aria-hidden="true"></i>
+            <a href="mailto:Infoprime282@gmail.com" dir="ltr">Infoprime282@gmail.com</a>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt footer-contact-icon" aria-hidden="true"></i>
+            <span>Jeddah, Saudi Arabia</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span class="footer-copy" data-i18n="footer.copy">© 2026 AMA Contracting Company. All Rights Reserved.</span>
+      <button class="footer-lang-toggle" onclick="window.AMAi18n.toggleLanguage()" aria-label="Switch language">العربية</button>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ================================================================
+     FLOATING ACTION BUTTONS
+     ================================================================ -->
+<div class="fab-wrap" aria-label="Quick actions">
+  <a href="https://wa.me/966575621102"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="fab fab-wa"
+     aria-label="Contact us on WhatsApp">
+    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+  </a>
+  <button id="fabTop" class="fab fab-top" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up" aria-hidden="true"></i>
+  </button>
+</div>
+
+
+<!-- ================================================================
+     SCRIPTS
+     ================================================================ -->
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+
 </body>
 </html>

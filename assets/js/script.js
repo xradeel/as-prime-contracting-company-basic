@@ -1,6 +1,6 @@
 /* ================================================================
-   AS Prime Contracting - Main JavaScript
-   Handles form validation, smooth scrolling, and interactions
+   AMA Contracting Company - Legacy Script (superseded by main.js)
+   Retained for reference only. Active scripts: i18n.js + main.js
    ================================================================ */
 
 // Initialize on DOM ready

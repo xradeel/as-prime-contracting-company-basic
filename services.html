@@ -1,228 +1,250 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Services - AS Prime Contracting Company</title>
-    <meta name="description" content="Explore AS Prime Contracting Company services including construction, development, urban planning, masterplanning, and specialized roofing solutions.">
-    <link rel="canonical" href="https://asprimecontracting.com/services.html">
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — AMA Contracting Company | Manpower, Cleaning, Facility Management KSA</title>
+  <meta name="description" content="Explore AMA Contracting Company's six integrated service divisions: manpower contracting, construction workforce, technical services, facility management, specialized cleaning, and hospitality logistics across Saudi Arabia.">
+  <link rel="canonical" href="https://asprimecontracting.com/services.html">
+  <link rel="icon" type="image/jpeg" href="assets/images/ama-logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .page-hero {
+      min-height: 42vh;
+      background-color: var(--bg-obsidian);
+      background-image: url('assets/images/construction-eng.avif');
+      background-size: cover; background-position: center;
+      display: flex; align-items: flex-end;
+      position: relative; padding-top: 100px;
+    }
+    .page-hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,12,14,0.70) 0%, rgba(11,12,14,0.92) 100%); }
+    .page-hero-content { position: relative; z-index: 1; padding: 48px 0 64px; }
+    .page-hero h1 { font-size: clamp(2rem, 4vw, 3rem); color: var(--text-light-primary); margin-bottom: 12px; }
+    .page-hero p { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: var(--text-light-muted); font-size: 1.05rem; }
+    html[lang="ar"] .page-hero p { font-family: 'Cairo', system-ui, sans-serif; }
+  </style>
 </head>
-<body data-page="services">
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
-        <div class="container-fluid">
-            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
-                <img src="assets/images/logo.jpg" alt="AS Prime Logo" style="height: 35px; margin-right: 10px;">
-                <span>AS Prime Contracting Company</span>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
-                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                </ul>
-            </div>
+<body>
+
+<!-- Navigation -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html#home" class="nav-brand">
+        <div class="nav-logo-wrap"><img src="assets/images/ama-logo-without-bg.png" onerror="this.src='assets/images/ama-logo.jpeg'" alt="AMA Contracting Company Logo" class="nav-logo"></div>
+        <div class="nav-brand-name">AMA Contracting Company<span data-i18n="nav.home">Home</span></div>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav.about">About</a></li>
+        <li><a href="services.html" class="nav-link active" data-i18n="nav.services">Services</a></li>
+        <li><a href="index.html#process" class="nav-link" data-i18n="nav.process">Process</a></li>
+        <li><a href="index.html#sectors" class="nav-link" data-i18n="nav.sectors">Sectors</a></li>
+        <li><a href="index.html#hse-qa" class="nav-link" data-i18n="nav.hse">HSE &amp; Quality</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="lang-toggle" onclick="window.AMAi18n.toggleLanguage()">العربية</button>
+        <a href="contact.html" class="btn-nav-cta" data-i18n="nav.cta">Request a Proposal</a>
+        <button class="nav-hamburger" aria-label="Toggle mobile menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="nav-drawer">
+  <ul role="list">
+    <li><a href="index.html" class="nav-link" data-i18n="nav.home">Home</a></li>
+    <li><a href="about.html" class="nav-link" data-i18n="nav.about">About</a></li>
+    <li><a href="services.html" class="nav-link" data-i18n="nav.services">Services</a></li>
+    <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+  </ul>
+  <div class="nav-drawer-actions">
+    <button class="lang-toggle" onclick="window.AMAi18n.toggleLanguage()">العربية</button>
+    <a href="contact.html" class="btn-primary" data-i18n="nav.cta">Request a Proposal</a>
+  </div>
+</div>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="page-hero-overlay" aria-hidden="true"></div>
+  <div class="container">
+    <div class="page-hero-content">
+      <span class="eyebrow" data-i18n="services.eyebrow">INTEGRATED SERVICES PORTFOLIO</span>
+      <h1 data-i18n="services.h2">Six Core Service Divisions</h1>
+      <p data-i18n="services.sub" style="max-width:580px;"></p>
+    </div>
+  </div>
+</div>
+
+<!-- Services Section -->
+<section class="section-charcoal" id="services">
+  <div class="container">
+    <div class="service-tabs reveal" role="tablist">
+      <button class="service-tab active" role="tab" data-tab="svc-d1" data-i18n="services.tab1">Division 01 — Manpower</button>
+      <button class="service-tab" role="tab" data-tab="svc-d2" data-i18n="services.tab2">Division 02 — Construction</button>
+      <button class="service-tab" role="tab" data-tab="svc-d3" data-i18n="services.tab3">Division 03 — Technical</button>
+      <button class="service-tab" role="tab" data-tab="svc-d4" data-i18n="services.tab4">Division 04 — Facility Mgmt</button>
+      <button class="service-tab" role="tab" data-tab="svc-d5" data-i18n="services.tab5">Division 05 — Cleaning</button>
+      <button class="service-tab" role="tab" data-tab="svc-d6" data-i18n="services.tab6">Division 06 — Logistics</button>
+    </div>
+    <div class="service-panels">
+      <div id="svc-d1" class="service-panel active" role="tabpanel">
+        <div class="service-panel-img"><img src="assets/images/manpower.avif" alt="Manpower contracting" loading="lazy"></div>
+        <div class="service-panel-content">
+          <span class="service-panel-num" data-i18n="services.d1num">DIVISION 01</span>
+          <h3 class="service-panel-title" data-i18n="services.d1title">Manpower Contracting</h3>
+          <div class="service-panel-ar" data-i18n="services.d1title">مقاولات القوى العاملة</div>
+          <p class="service-panel-summary" data-i18n="services.d1summary">Flexible, organized workforce support structured around agreed roles, site locations, assignment durations, and supervision requirements.</p>
+          <div class="service-offerings">
+            <div class="service-offering-item" data-i18n="services.d1o1">Short- or long-duration workforce agreements</div>
+            <div class="service-offering-item" data-i18n="services.d1o2">Skilled &amp; Technical trades</div>
+            <div class="service-offering-item" data-i18n="services.d1o3">Construction &amp; Mechanical site personnel</div>
+            <div class="service-offering-item" data-i18n="services.d1o4">General &amp; Operational support</div>
+            <div class="service-offering-item" data-i18n="services.d1o5">Operational follow-up &amp; replacement coordination</div>
+          </div>
         </div>
-    </nav>
-
-    <!-- Page Header -->
-    <section class="page-header section-padding bg-dark text-white position-relative overflow-hidden">
-        <div class="container position-relative z-3">
-            <h1 class="display-4 fw-bold mb-3">Our Services</h1>
-            <p class="fs-5">Comprehensive construction and development solutions</p>
+      </div>
+      <div id="svc-d2" class="service-panel" role="tabpanel">
+        <div class="service-panel-img"><img src="assets/images/construction-eng.avif" alt="Construction workforce" loading="lazy"></div>
+        <div class="service-panel-content">
+          <span class="service-panel-num" data-i18n="services.d2num">DIVISION 02</span>
+          <h3 class="service-panel-title" data-i18n="services.d2title">Construction Workforce Support</h3>
+          <div class="service-panel-ar" data-i18n="services.d2title">دعم القوى العاملة للإنشاءات</div>
+          <p class="service-panel-summary" data-i18n="services.d2summary">Practical, site-ready personnel support organized around active construction fronts.</p>
+          <div class="service-offerings">
+            <div class="service-offering-item" data-i18n="services.d2o1">Civil and general site support</div>
+            <div class="service-offering-item" data-i18n="services.d2o2">Concrete and masonry activity support</div>
+            <div class="service-offering-item" data-i18n="services.d2o3">Finishing and installation workforce support</div>
+            <div class="service-offering-item" data-i18n="services.d2o4">Pre-deployment briefing, PPE compliance &amp; site supervision</div>
+          </div>
         </div>
-    </section>
-
-    <!-- Services Grid -->
-    <section class="section-padding">
-        <div class="container">
-            <!-- Service 1: Construction & Development -->
-            <div class="row align-items-center g-5 mb-5">
-                <div class="col-lg-6">
-                    <div class="bg-secondary rounded-lg p-5" style="min-height: 400px; display: flex; align-items: center; justify-content: center;">
-                        <i class="fas fa-hard-hat fa-10x text-white opacity-25"></i>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <h2 class="section-title mb-4">Construction & Development</h2>
-                    <p class="fs-5 mb-3 text-muted">We provide comprehensive construction management services for residential and commercial projects, utilizing the latest technologies and best practices in the industry.</p>
-                    <h5 class="mb-3">Key Features:</h5>
-                    <ul class="list-unstyled mb-4">
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Professional project management</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Quality assurance protocols</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Cost-effective solutions</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Timeline compliance</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Modern construction techniques</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Skilled workforce</li>
-                    </ul>
-                    <a href="contact.html" class="btn btn-gold">Discuss Your Project</a>
-                </div>
-            </div>
-
-            <hr class="my-5">
-
-            <!-- Service 2: Urban Planning & Masterplanning -->
-            <div class="row align-items-center g-5 mb-5 flex-lg-row-reverse">
-                <div class="col-lg-6">
-                    <div class="bg-secondary rounded-lg p-5" style="min-height: 400px; display: flex; align-items: center; justify-content: center;">
-                        <i class="fas fa-city fa-10x text-white opacity-25"></i>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <h2 class="section-title mb-4">Urban Planning & Masterplanning</h2>
-                    <p class="fs-5 mb-3 text-muted">Our urban planning expertise creates innovative, sustainable communities that balance modern living with environmental responsibility. We specialize in masterplanning for large-scale residential developments.</p>
-                    <h5 class="mb-3">Key Services:</h5>
-                    <ul class="list-unstyled mb-4">
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Comprehensive urban design</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>3D modeling and visualization</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Sustainable community planning</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Infrastructure integration</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Zoning and regulatory compliance</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Economic feasibility studies</li>
-                    </ul>
-                    <a href="contact.html" class="btn btn-gold">Get Planning Consultation</a>
-                </div>
-            </div>
-
-            <hr class="my-5">
-
-            <!-- Service 3: Specialized Roofing -->
-            <div class="row align-items-center g-5">
-                <div class="col-lg-6">
-                    <div class="bg-secondary rounded-lg p-5" style="min-height: 400px; display: flex; align-items: center; justify-content: center;">
-                        <i class="fas fa-layer-group fa-10x text-white opacity-25"></i>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <h2 class="section-title mb-4">Specialized Roofing</h2>
-                    <p class="fs-5 mb-3 text-muted">We specialize in premium roofing solutions featuring innovative wavy architectural designs. Our roofing systems combine aesthetic appeal with superior durability and weather resistance.</p>
-                    <h5 class="mb-3">Specializations:</h5>
-                    <ul class="list-unstyled mb-4">
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Wavy architectural roofing designs</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Gold-toned finishing options</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Premium materials and installation</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Weather and climate resistance</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Custom design integration</li>
-                        <li class="mb-2"><i class="fas fa-check me-2 text-gold"></i>Maintenance and warranty support</li>
-                    </ul>
-                    <a href="contact.html" class="btn btn-gold">Request Roofing Quote</a>
-                </div>
-            </div>
+      </div>
+      <div id="svc-d3" class="service-panel" role="tabpanel">
+        <div class="service-panel-img"><img src="assets/images/technical.avif" alt="Technical and mechanical services" loading="lazy"></div>
+        <div class="service-panel-content">
+          <span class="service-panel-num" data-i18n="services.d3num">DIVISION 03</span>
+          <h3 class="service-panel-title" data-i18n="services.d3title">Technical &amp; Mechanical Services</h3>
+          <div class="service-panel-ar" data-i18n="services.d3title">الخدمات الفنية والميكانيكية</div>
+          <p class="service-panel-summary" data-i18n="services.d3summary">Coordinated technical and mechanical personnel supporting facilities and equipment.</p>
+          <div class="service-offerings">
+            <div class="service-offering-item" data-i18n="services.d3o1">Mechanical and equipment assistance</div>
+            <div class="service-offering-item" data-i18n="services.d3o2">Routine technical support</div>
+            <div class="service-offering-item" data-i18n="services.d3o3">Maintenance activity assistance</div>
+            <div class="service-offering-item" data-i18n="services.d3o4">Site-coordinated technical roles</div>
+          </div>
         </div>
-    </section>
-
-    <!-- Service Process -->
-    <section class="section-padding bg-light">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="section-title mb-3">Our Process</h2>
-                <p class="text-muted fs-5">How we deliver exceptional results</p>
-            </div>
-
-            <div class="row">
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="text-center">
-                        <div class="bg-gold-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px; font-size: 28px;">1</div>
-                        <h5 class="mb-2">Consultation</h5>
-                        <p class="text-muted">We listen to your vision and requirements, understanding your goals and constraints</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="text-center">
-                        <div class="bg-gold-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px; font-size: 28px;">2</div>
-                        <h5 class="mb-2">Planning & Design</h5>
-                        <p class="text-muted">Our experts create detailed plans, designs, and 3D models tailored to your needs</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="text-center">
-                        <div class="bg-gold-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px; font-size: 28px;">3</div>
-                        <h5 class="mb-2">Execution</h5>
-                        <p class="text-muted">Our skilled teams execute the project with precision, maintaining quality standards</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="text-center">
-                        <div class="bg-gold-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px; font-size: 28px;">4</div>
-                        <h5 class="mb-2">Quality Assurance</h5>
-                        <p class="text-muted">Comprehensive inspections ensure everything meets our rigorous quality standards</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="text-center">
-                        <div class="bg-gold-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px; font-size: 28px;">5</div>
-                        <h5 class="mb-2">Delivery</h5>
-                        <p class="text-muted">Project handover with full documentation and support for your satisfaction</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4 mb-4">
-                    <div class="text-center">
-                        <div class="bg-gold-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px; font-size: 28px;">6</div>
-                        <h5 class="mb-2">Support</h5>
-                        <p class="text-muted">Ongoing maintenance and support to ensure long-term project success</p>
-                    </div>
-                </div>
-            </div>
+      </div>
+      <div id="svc-d4" class="service-panel" role="tabpanel">
+        <div class="service-panel-img"><img src="assets/images/hero-image.avif" alt="Facility management" loading="lazy"></div>
+        <div class="service-panel-content">
+          <span class="service-panel-num" data-i18n="services.d4num">DIVISION 04</span>
+          <h3 class="service-panel-title" data-i18n="services.d4title">Facility Management &amp; Property Maintenance</h3>
+          <div class="service-panel-ar" data-i18n="services.d4title">إدارة المرافق وصيانة العقارات</div>
+          <p class="service-panel-summary" data-i18n="services.d4summary">Preserving the condition and usability of commercial, residential, and occupied properties.</p>
+          <div class="service-offerings">
+            <div class="service-offering-item" data-i18n="services.d4o1">Routine facility support &amp; scheduled checks</div>
+            <div class="service-offering-item" data-i18n="services.d4o2">Minor maintenance assistance</div>
+            <div class="service-offering-item" data-i18n="services.d4o3">Inspection and issue reporting</div>
+            <div class="service-offering-item" data-i18n="services.d4o4">Coordination with specialist service providers</div>
+          </div>
         </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="cta-section section-padding bg-dark text-white">
-        <div class="container text-center">
-            <h2 class="mb-4">Ready to Transform Your Vision?</h2>
-            <p class="fs-5 mb-4">Let's discuss how our services can meet your project needs</p>
-            <a href="contact.html" class="btn btn-gold btn-lg">
-                <i class="fas fa-envelope me-2"></i>Contact Us Today
-            </a>
+      </div>
+      <div id="svc-d5" class="service-panel" role="tabpanel">
+        <div class="service-panel-img"><img src="assets/images/cleaner-worker.jpg" alt="Specialized cleaning" loading="lazy"></div>
+        <div class="service-panel-content">
+          <span class="service-panel-num" data-i18n="services.d5num">DIVISION 05</span>
+          <h3 class="service-panel-title" data-i18n="services.d5title">Specialized Cleaning Services</h3>
+          <div class="service-panel-ar" data-i18n="services.d5title">خدمات التنظيف المتخصصة</div>
+          <p class="service-panel-summary" data-i18n="services.d5summary">Organized, supervised cleaning teams tailored to facility type and hygiene standards.</p>
+          <div class="service-offerings">
+            <div class="service-offering-item" data-i18n="services.d5o1">Mall &amp; Retail Cleaning</div>
+            <div class="service-offering-item" data-i18n="services.d5o2">Warehouse &amp; Industrial Cleaning</div>
+            <div class="service-offering-item" data-i18n="services.d5o3">Hospital &amp; Healthcare Cleaning</div>
+            <div class="service-offering-item" data-i18n="services.d5o4">High-Rise Building &amp; Glass Cleaning</div>
+            <div class="service-offering-item" data-i18n="services.d5o5">Routine &amp; Commercial Cleaning</div>
+          </div>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-dark text-white py-5 border-top border-secondary">
-        <div class="container">
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <h5 class="mb-3"><img src="assets/images/logo.jpg" alt="AS Prime Logo" style="height: 20px; display: inline-block; margin-right: 8px;">AS Prime Contracting Company</h5>
-                    <p class="text-muted">Professional construction and urban planning solutions.</p>
-                </div>
-                <div class="col-md-4">
-                    <h5 class="mb-3">Quick Links</h5>
-                    <ul class="list-unstyled">
-                        <li class="mb-2"><a href="about.html" class="text-muted text-decoration-none">About Us</a></li>
-                        <li class="mb-2"><a href="services.html" class="text-muted text-decoration-none">Services</a></li>
-                        <li class="mb-2"><a href="projects.html" class="text-muted text-decoration-none">Projects</a></li>
-                        <li><a href="contact.html" class="text-muted text-decoration-none">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-4">
-                    <h5 class="mb-3">Contact Information</h5>
-                    <p class="text-muted mb-2"><i class="fas fa-map-marker-alt me-2 text-gold"></i>Al-Thaghr District, Jeddah, Saudi Arabia</p>
-                    <p class="text-muted mb-0"><i class="fas fa-phone me-2 text-gold"></i><a href="tel:+966509987947" class="text-muted text-decoration-none">+966 509987947</a></p>
-                </div>
-            </div>
-            <hr class="border-secondary my-4">
-            <div class="row align-items-center">
-                <div class="col-md-6 text-muted small"><p>&copy; 2024 AS Prime Contracting Company. All rights reserved.</p></div>
-                <div class="col-md-6 text-end text-muted small"><p>Professional Construction | Urban Planning | Specialized Roofing</p></div>
-            </div>
+      </div>
+      <div id="svc-d6" class="service-panel" role="tabpanel">
+        <div class="service-panel-img"><img src="assets/images/logistics.jpeg" alt="Hospitality and logistics" loading="lazy"></div>
+        <div class="service-panel-content">
+          <span class="service-panel-num" data-i18n="services.d6num">DIVISION 06</span>
+          <h3 class="service-panel-title" data-i18n="services.d6title">Hospitality, Logistics &amp; Support Services</h3>
+          <div class="service-panel-ar" data-i18n="services.d6title">الضيافة والخدمات اللوجستية والدعم الإضافي</div>
+          <p class="service-panel-summary" data-i18n="services.d6summary">People-led operational support spanning warehouse logistics, hospitality staffing, and event execution.</p>
+          <div class="service-offerings">
+            <div class="service-offering-item" data-i18n="services.d6o1">Loading, Unloading &amp; Logistics Manpower</div>
+            <div class="service-offering-item" data-i18n="services.d6o2">Hotel &amp; Restaurant Staffing</div>
+            <div class="service-offering-item" data-i18n="services.d6o3">Catering &amp; Event Management Support</div>
+            <div class="service-offering-item" data-i18n="services.d6o4">Pest Control Support</div>
+          </div>
         </div>
-    </footer>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/script.js"></script>
+<!-- CTA -->
+<section class="section-dark" style="padding-block:72px; text-align:center;">
+  <div class="container">
+    <span class="eyebrow" style="justify-content:center;">READY TO START?</span>
+    <h2 style="color:var(--text-light-primary);font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:16px;" data-i18n="contact.h2">Let Us Support Your Next Operational Requirement</h2>
+    <p style="font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--text-light-muted);margin-bottom:36px;font-size:1rem;" data-i18n="contact.sub">Reach out for a proposal, consultation, or general inquiry.</p>
+    <a href="contact.html" class="btn-primary"><span data-i18n="nav.cta">Request a Proposal</span> <i class="fas fa-arrow-right arrow-icon" aria-hidden="true"></i></a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="nav-logo-wrap" style="display:inline-flex;margin-bottom:16px;"><img src="assets/images/ama-logo-without-bg.png" onerror="this.src='assets/images/ama-logo.jpeg'" alt="AMA Contracting" style="height:40px;width:auto;"></div>
+        <div class="footer-brand-name">AMA Contracting Company</div>
+        <p class="footer-brand-stmt" data-i18n="footer.brand_stmt">Coordinated contracting, workforce supply, cleaning, and facility management across the Kingdom of Saudi Arabia.</p>
+      </div>
+      <div>
+        <div class="footer-col-title" data-i18n="footer.col2">Navigation</div>
+        <div class="footer-links">
+          <a href="index.html" class="footer-link" data-i18n="footer.link_home">Home</a>
+          <a href="about.html" class="footer-link" data-i18n="footer.link_about">About</a>
+          <a href="services.html" class="footer-link" data-i18n="footer.link_services">Services</a>
+          <a href="contact.html" class="footer-link" data-i18n="footer.link_contact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title" data-i18n="footer.col3">Services</div>
+        <div class="footer-links">
+          <a href="#" class="footer-link" data-i18n="footer.svc1">Manpower Contracting</a>
+          <a href="#" class="footer-link" data-i18n="footer.svc4">Facility Management</a>
+          <a href="#" class="footer-link" data-i18n="footer.svc5">Specialized Cleaning</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title" data-i18n="footer.col4">Contact</div>
+        <div class="footer-contact-items">
+          <div class="footer-contact-item"><i class="fas fa-phone footer-contact-icon" aria-hidden="true"></i><a href="tel:+966575621102" dir="ltr">0575621102</a></div>
+          <div class="footer-contact-item"><i class="fas fa-envelope footer-contact-icon" aria-hidden="true"></i><a href="mailto:Infoprime282@gmail.com" dir="ltr">Infoprime282@gmail.com</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy" data-i18n="footer.copy">© 2026 AMA Contracting Company. All Rights Reserved.</span>
+      <button class="footer-lang-toggle" onclick="window.AMAi18n.toggleLanguage()">العربية</button>
+    </div>
+  </div>
+</footer>
+
+<div class="fab-wrap">
+  <a href="https://wa.me/966575621102" target="_blank" rel="noopener" class="fab fab-wa" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+  <button id="fabTop" class="fab fab-top" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+</div>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

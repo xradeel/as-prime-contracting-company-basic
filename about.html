@@ -1,172 +1,262 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - AS Prime Contracting Company</title>
-    <meta name="description" content="Learn about AS Prime Contracting Company, our values, construction expertise, and commitment to innovative development across Saudi Arabia.">
-    <link rel="canonical" href="https://asprimecontracting.com/about.html">
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About AMA Contracting Company | Coordinated Contracting &amp; Facility Solutions — KSA</title>
+  <meta name="description" content="Learn about AMA Contracting Company — our vision, mission, core values, and coordinated approach to manpower, cleaning, technical services, and facility management in Saudi Arabia.">
+  <link rel="canonical" href="https://asprimecontracting.com/about.html">
+  <link rel="icon" type="image/jpeg" href="assets/images/ama-logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .page-hero {
+      min-height: 42vh;
+      background-color: var(--bg-obsidian);
+      background-image: url('assets/images/hero-image.avif');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: flex-end;
+      position: relative;
+      padding-top: 100px;
+    }
+    .page-hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(11,12,14,0.70) 0%, rgba(11,12,14,0.92) 100%);
+    }
+    .page-hero-content {
+      position: relative; z-index: 1;
+      padding: 48px 0 64px;
+    }
+    .page-hero h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      color: var(--text-light-primary);
+      margin-bottom: 12px;
+    }
+    .page-hero p {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      color: var(--text-light-muted);
+      font-size: 1.05rem;
+    }
+    html[lang="ar"] .page-hero p {
+      font-family: 'Cairo', system-ui, sans-serif;
+    }
+    .breadcrumb {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      font-size: 0.78rem;
+      color: var(--text-light-muted);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    html[lang="ar"] .breadcrumb { font-family: 'Cairo', system-ui, sans-serif; }
+    .breadcrumb a { color: var(--gold-primary); }
+    .breadcrumb a:hover { color: var(--gold-champagne); }
+  </style>
 </head>
-<body data-page="about">
-    <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
-        <div class="container-fluid">
-            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
-                <img src="assets/images/logo.jpg" alt="AS Prime Logo" style="height: 35px; margin-right: 10px;">
-                <span>AS Prime Contracting Company</span>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="about.html">About Us</a></li>
-                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
-                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                </ul>
-            </div>
+<body>
+
+<!-- Navigation -->
+<nav id="navbar" role="navigation">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html#home" class="nav-brand">
+        <div class="nav-logo-wrap">
+          <img src="assets/images/ama-logo-without-bg.png"
+               onerror="this.src='assets/images/ama-logo.jpeg'"
+               alt="AMA Contracting Company Logo" class="nav-logo">
         </div>
-    </nav>
+        <div class="nav-brand-name">AMA Contracting Company<span data-i18n="nav.home">Home</span></div>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" class="nav-link active" data-i18n="nav.about">About</a></li>
+        <li><a href="index.html#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+        <li><a href="index.html#process" class="nav-link" data-i18n="nav.process">Process</a></li>
+        <li><a href="index.html#sectors" class="nav-link" data-i18n="nav.sectors">Sectors</a></li>
+        <li><a href="index.html#hse-qa" class="nav-link" data-i18n="nav.hse">HSE &amp; Quality</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="lang-toggle" onclick="window.AMAi18n.toggleLanguage()">العربية</button>
+        <a href="contact.html" class="btn-nav-cta" data-i18n="nav.cta">Request a Proposal</a>
+        <button class="nav-hamburger" aria-label="Toggle mobile menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </div>
+</nav>
 
-    <!-- Page Header -->
-    <section class="page-header section-padding bg-dark text-white position-relative overflow-hidden">
-        <svg class="position-absolute top-0 start-0" width="100" height="100" viewBox="0 0 100 100" opacity="0.1">
-            <circle cx="50" cy="50" r="40" fill="#B8860B"/>
-        </svg>
-        <div class="container position-relative z-3">
-            <h1 class="display-4 fw-bold mb-3">About AS Prime Contracting Company</h1>
-            <p class="fs-5">Transforming Saudi Arabia's urban landscape through innovative development</p>
+<!-- Mobile Drawer -->
+<div class="nav-drawer">
+  <ul role="list">
+    <li><a href="index.html#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+    <li><a href="about.html" class="nav-link" data-i18n="nav.about">About</a></li>
+    <li><a href="index.html#services" class="nav-link" data-i18n="nav.services">Services</a></li>
+    <li><a href="index.html#process" class="nav-link" data-i18n="nav.process">Process</a></li>
+    <li><a href="index.html#sectors" class="nav-link" data-i18n="nav.sectors">Sectors</a></li>
+    <li><a href="index.html#hse-qa" class="nav-link" data-i18n="nav.hse">HSE &amp; Quality</a></li>
+    <li><a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+  </ul>
+  <div class="nav-drawer-actions">
+    <button class="lang-toggle" onclick="window.AMAi18n.toggleLanguage()">العربية</button>
+    <a href="contact.html" class="btn-primary" data-i18n="nav.cta">Request a Proposal</a>
+  </div>
+</div>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="page-hero-overlay" aria-hidden="true"></div>
+  <div class="container">
+    <div class="page-hero-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right" style="font-size:0.65rem;" aria-hidden="true"></i>
+        <span data-i18n="nav.about">About</span>
+      </div>
+      <span class="eyebrow" data-i18n="about.eyebrow">ABOUT AMA CONTRACTING COMPANY</span>
+      <h1 data-i18n="about.h2">Coordinated People. Reliable Support. Clear Delivery.</h1>
+      <p data-i18n="about.body" style="max-width:640px;"></p>
+    </div>
+  </div>
+</div>
+
+<!-- About Content -->
+<section class="section-light" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-photo-wrap reveal">
+        <img src="assets/images/construction-eng.avif"
+             alt="Construction engineers at a modern site" class="about-photo" loading="lazy">
+        <div class="about-badge">
+          <span class="about-badge-num" data-i18n="about.badgeNum">KSA</span>
+          <span class="about-badge-label" data-i18n="about.badgeLabel">Established · 2020</span>
         </div>
-    </section>
-
-    <!-- Company Overview -->
-    <section class="section-padding">
-        <div class="container">
-            <div class="row align-items-center g-5">
-                <div class="col-lg-6">
-                    <h2 class="section-title mb-4">Our Story</h2>
-                    <p class="fs-5 mb-3 text-muted">AS Prime Contracting Company is a premier development company transforming Saudi Arabia's urban landscape with innovative, sustainable communities and world-class infrastructure.</p>
-                    <p class="fs-5 mb-3 text-muted">AS Prime Contracting Company brings decades of contracting expertise with cutting-edge construction techniques and sustainable practices. Our portfolio spans iconic residential, commercial, and infrastructure projects across Saudi Arabia.</p>
-                    <p class="fs-5 mb-4 text-muted">We believe in creating spaces that not only meet present needs but also anticipate future growth and sustainability requirements.</p>
-                    <ul class="list-unstyled mb-4">
-                        <li class="mb-3"><i class="fas fa-check-circle me-3" style="color: #B8860B;"></i><strong>Professional Excellence</strong> - Commitment to highest standards</li>
-                        <li class="mb-3"><i class="fas fa-check-circle me-3" style="color: #B8860B;"></i><strong>Innovation</strong> - Cutting-edge construction techniques</li>
-                        <li class="mb-3"><i class="fas fa-check-circle me-3" style="color: #B8860B;"></i><strong>Sustainability</strong> - Environmentally conscious solutions</li>
-                        <li><i class="fas fa-check-circle me-3" style="color: #B8860B;"></i><strong>Client Focus</strong> - Your vision is our priority</li>
-                    </ul>
-                </div>
-                <div class="col-lg-6">
-                    <div class="bg-secondary rounded-lg p-5" style="min-height: 400px; display: flex; align-items: center; justify-content: center;">
-                        <i class="fas fa-building fa-10x text-white opacity-25"></i>
-                    </div>
-                </div>
-            </div>
+      </div>
+      <div class="about-content reveal">
+        <span class="eyebrow" data-i18n="about.eyebrow">ABOUT AMA CONTRACTING COMPANY</span>
+        <h2 data-i18n="about.h2">Coordinated People. Reliable Support. Clear Delivery.</h2>
+        <p class="about-body" data-i18n="about.body">AMA Contracting Company brings together contracting workforce support, specialized cleaning services, technical and mechanical assistance, and property maintenance through one coordinated operating approach.</p>
+        <div class="about-cards">
+          <div class="about-card">
+            <div class="about-card-title" data-i18n="about.card1title">KSA-Wide Operations</div>
+            <div class="about-card-text" data-i18n="about.card1text">Serving commercial, industrial, and project sites across the Kingdom.</div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-title" data-i18n="about.card2title">Single-Point Coordination</div>
+            <div class="about-card-text" data-i18n="about.card2text">One accountable partner for manpower, maintenance, and facility care.</div>
+          </div>
+          <div class="about-card">
+            <div class="about-card-title" data-i18n="about.card3title">Long-Term Partnerships</div>
+            <div class="about-card-text" data-i18n="about.card3text">Built on service quality, responsiveness, and operational continuity.</div>
+          </div>
         </div>
-    </section>
-
-
-
-    <!-- Core Values -->
-    <section class="section-padding">
-        <div class="container">
-            <div class="text-center mb-5">
-                <h2 class="section-title mb-3">Core Values</h2>
-                <p class="text-muted fs-5">The principles that guide our business</p>
-            </div>
-
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-3">
-                    <div class="text-center">
-                        <div class="bg-gold-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
-                            <i class="fas fa-handshake fa-2x"></i>
-                        </div>
-                        <h5 class="mb-2">Integrity</h5>
-                        <p class="text-muted small">Honest dealings and transparent communication with all stakeholders</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-3">
-                    <div class="text-center">
-                        <div class="bg-gold-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
-                            <i class="fas fa-lightbulb fa-2x"></i>
-                        </div>
-                        <h5 class="mb-2">Innovation</h5>
-                        <p class="text-muted small">Embracing new ideas and cutting-edge technologies</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-3">
-                    <div class="text-center">
-                        <div class="bg-gold-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
-                            <i class="fas fa-leaf fa-2x"></i>
-                        </div>
-                        <h5 class="mb-2">Sustainability</h5>
-                        <p class="text-muted small">Environmental responsibility in all our operations</p>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-3">
-                    <div class="text-center">
-                        <div class="bg-gold-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 80px; height: 80px;">
-                            <i class="fas fa-star fa-2x"></i>
-                        </div>
-                        <h5 class="mb-2">Excellence</h5>
-                        <p class="text-muted small">Pursuing the highest standards in everything we do</p>
-                    </div>
-                </div>
-            </div>
+        <div style="margin-top:36px;">
+          <a href="contact.html" class="btn-primary">
+            <span data-i18n="nav.cta">Request a Proposal</span>
+            <i class="fas fa-arrow-right arrow-icon" aria-hidden="true"></i>
+          </a>
         </div>
-    </section>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- CTA Section -->
-    <section class="cta-section section-padding bg-dark text-white">
-        <div class="container text-center">
-            <h2 class="mb-4">Partner With Us</h2>
-            <p class="fs-5 mb-4">Ready to start your next construction project?</p>
-            <a href="contact.html" class="btn btn-gold btn-lg">
-                <i class="fas fa-envelope me-2"></i>Get in Touch
-            </a>
+<!-- Vision & Mission -->
+<section class="section-dark">
+  <div class="container">
+    <div class="vision-quote-wrap reveal">
+      <div class="vision-2030-badge">
+        <span data-i18n="vision.v2030badge">SAUDI VISION 2030 ALIGNED</span>
+      </div>
+      <span class="eyebrow" data-i18n="vision.eyebrow">LEADERSHIP & DIRECTION</span>
+      <blockquote class="vision-quote" data-i18n="vision.quote">"At AMA Contracting Company, our mission is to deliver reliable, high-quality contracting, workforce, cleaning, and facility support solutions..."</blockquote>
+      <div class="vision-attr" data-i18n="vision.attr">Executive Leadership — AMA Contracting Company</div>
+    </div>
+    <div class="vm-cards reveal">
+      <div class="vm-card">
+        <div class="vm-card-icon">👁️</div>
+        <div class="vm-card-title" data-i18n="vision.visionTitle">Our Vision</div>
+        <p class="vm-card-text" data-i18n="vision.visionText">To be a trusted regional catalyst for superior contracting, facility, and workforce performance.</p>
+      </div>
+      <div class="vm-card">
+        <div class="vm-card-icon">🎯</div>
+        <div class="vm-card-title" data-i18n="vision.missionTitle">Our Mission</div>
+        <p class="vm-card-text" data-i18n="vision.missionText">To support clients with coordinated people, reliable processes, and responsive service delivery.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Core Values -->
+<section class="section-tint">
+  <div class="container">
+    <div class="values-header reveal">
+      <span class="eyebrow" data-i18n="values.eyebrow">OUR FOUNDATIONS</span>
+      <h2 data-i18n="values.h2">The Values We Work By</h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-card reveal"><span class="value-num" data-i18n="values.v1num">01</span><div class="value-icon">🛡️</div><div class="value-title" data-i18n="values.v1title">Safety</div><p class="value-text" data-i18n="values.v1text">Protect people and the workplace in every assignment.</p></div>
+      <div class="value-card reveal"><span class="value-num" data-i18n="values.v2num">02</span><div class="value-icon">🤝</div><div class="value-title" data-i18n="values.v2title">Reliability</div><p class="value-text" data-i18n="values.v2text">Deliver what has been agreed, every time.</p></div>
+      <div class="value-card reveal"><span class="value-num" data-i18n="values.v3num">03</span><div class="value-icon">⚖️</div><div class="value-title" data-i18n="values.v3title">Accountability</div><p class="value-text" data-i18n="values.v3text">Take ownership of actions and outcomes.</p></div>
+      <div class="value-card reveal"><span class="value-num" data-i18n="values.v4num">04</span><div class="value-icon">🏆</div><div class="value-title" data-i18n="values.v4title">Quality</div><p class="value-text" data-i18n="values.v4text">Maintain consistent service standards.</p></div>
+      <div class="value-card reveal"><span class="value-num" data-i18n="values.v5num">05</span><div class="value-icon">⚡</div><div class="value-title" data-i18n="values.v5title">Responsiveness</div><p class="value-text" data-i18n="values.v5text">Act promptly and communicate clearly.</p></div>
+      <div class="value-card reveal"><span class="value-num" data-i18n="values.v6num">06</span><div class="value-icon">🌟</div><div class="value-title" data-i18n="values.v6title">Respect</div><p class="value-text" data-i18n="values.v6text">Work professionally with clients and teams.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="nav-logo-wrap" style="display:inline-flex;margin-bottom:16px;"><img src="assets/images/ama-logo-without-bg.png" onerror="this.src='assets/images/ama-logo.jpeg'" alt="AMA Contracting" style="height:40px;width:auto;"></div>
+        <div class="footer-brand-name">AMA Contracting Company</div>
+        <p class="footer-brand-stmt" data-i18n="footer.brand_stmt">Coordinated contracting, workforce supply, cleaning, and facility management across the Kingdom of Saudi Arabia.</p>
+      </div>
+      <div>
+        <div class="footer-col-title" data-i18n="footer.col2">Navigation</div>
+        <div class="footer-links">
+          <a href="index.html" class="footer-link" data-i18n="footer.link_home">Home</a>
+          <a href="about.html" class="footer-link" data-i18n="footer.link_about">About</a>
+          <a href="services.html" class="footer-link" data-i18n="footer.link_services">Services</a>
+          <a href="contact.html" class="footer-link" data-i18n="footer.link_contact">Contact</a>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-dark text-white py-5 border-top border-secondary">
-        <div class="container">
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <h5 class="mb-3"><i class="fas fa-building me-2" style="color: #B8860B;"></i>AS Prime Contracting</h5>
-                    <p class="text-muted">Professional construction and urban planning solutions based in Jeddah, Saudi Arabia.</p>
-                </div>
-                <div class="col-md-4">
-                    <h5 class="mb-3">Quick Links</h5>
-                    <ul class="list-unstyled">
-                        <li class="mb-2"><a href="about.html" class="text-muted text-decoration-none">About Us</a></li>
-                        <li class="mb-2"><a href="services.html" class="text-muted text-decoration-none">Services</a></li>
-                        <li class="mb-2"><a href="projects.html" class="text-muted text-decoration-none">Projects</a></li>
-                        <li><a href="contact.html" class="text-muted text-decoration-none">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-4">
-                    <h5 class="mb-3">Contact Information</h5>
-                    <p class="text-muted mb-2"><i class="fas fa-map-marker-alt me-2 text-gold"></i>Al-Thaghr District, Jeddah, Saudi Arabia</p>
-                    <p class="text-muted mb-0"><i class="fas fa-phone me-2 text-gold"></i><a href="tel:+966509987947" class="text-muted text-decoration-none">+966 509987947</a></p>
-                </div>
-            </div>
-            <hr class="border-secondary my-4">
-            <div class="row align-items-center">
-                <div class="col-md-6 text-muted small"><p>&copy; 2024 AS Prime Contracting Company. All rights reserved.</p></div>
-                <div class="col-md-6 text-end text-muted small"><p>Professional Construction | Urban Planning | Specialized Roofing</p></div>
-            </div>
+      </div>
+      <div>
+        <div class="footer-col-title" data-i18n="footer.col3">Services</div>
+        <div class="footer-links">
+          <a href="services.html" class="footer-link" data-i18n="footer.svc1">Manpower Contracting</a>
+          <a href="services.html" class="footer-link" data-i18n="footer.svc4">Facility Management</a>
+          <a href="services.html" class="footer-link" data-i18n="footer.svc5">Specialized Cleaning</a>
         </div>
-    </footer>
+      </div>
+      <div>
+        <div class="footer-col-title" data-i18n="footer.col4">Contact</div>
+        <div class="footer-contact-items">
+          <div class="footer-contact-item"><i class="fas fa-phone footer-contact-icon" aria-hidden="true"></i><a href="tel:+966575621102" dir="ltr">0575621102</a></div>
+          <div class="footer-contact-item"><i class="fas fa-envelope footer-contact-icon" aria-hidden="true"></i><a href="mailto:Infoprime282@gmail.com" dir="ltr">Infoprime282@gmail.com</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy" data-i18n="footer.copy">© 2026 AMA Contracting Company. All Rights Reserved.</span>
+      <button class="footer-lang-toggle" onclick="window.AMAi18n.toggleLanguage()">العربية</button>
+    </div>
+  </div>
+</footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/js/script.js"></script>
+<div class="fab-wrap">
+  <a href="https://wa.me/966575621102" target="_blank" rel="noopener" class="fab fab-wa" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+  <button id="fabTop" class="fab fab-top" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+</div>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
